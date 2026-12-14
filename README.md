@@ -1,4 +1,4 @@
-# Sprint Agentic MCP – Notes Application Automation
+Notes-App-Test-Automation
 
 A Java-based test automation framework for the Notes web application, combining UI automation, API testing, end-to-end testing, AI-assisted automation, and performance testing.
 
