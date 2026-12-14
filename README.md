@@ -125,15 +125,27 @@ Review:
 
 Update the required settings for your local environment.
 
-### 6. Configure the Groq API key
+### 6. Configure environment variables
 
-The AI integration reads its API key from the `GROQ_API_KEY` environment variable.
+The framework uses environment variables to manage API credentials and Notes application login credentials securely.
 
-On macOS/Linux:
+The following environment variables are required:
+
+| Variable | Purpose |
+|---|---|
+| `GROQ_API_KEY` | Groq API authentication |
+| `NOTES_EMAIL` | Notes application test account email |
+| `NOTES_PASSWORD` | Notes application test account password |
+
+On macOS/Linux, configure them in your terminal:
 
 ```bash
 export GROQ_API_KEY="your_groq_api_key"
+export NOTES_EMAIL="your_test_email"
+export NOTES_PASSWORD="your_test_password"
 ```
+
+These variables are used by the UI and end-to-end test classes. Credentials are read at runtime rather than hardcoded in the test source files.
 
 Do not commit API keys, passwords, or other sensitive information to the repository.
 
