@@ -45,3 +45,23 @@ screenshots/
 GeneratedData/
 *.log
 jmeter.log
+
+# Environment and sensitive configuration
+.env
+.env.*
+!.env.example
+
+# Temporary files
+.DS_Store
+*.tmp
+
+# Local performance testing credentials
+users.csv
+
+# Local test data containing credentials
+users.csv
+src/test/resources/testdata.xlsx
+
+# Local files containing test credentials
+users.csv
+src/test/resources/testdata.xlsx

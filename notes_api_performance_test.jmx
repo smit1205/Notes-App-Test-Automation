@@ -48,12 +48,7 @@
     </TestPlan>
     <hashTree>
 
-      <!-- CSV: users.csv already in project root
-           email,password
-           smitpidurkar12@gmail.com,Smit@123
-           smitp@gmail.com,Pass@456
-           smitp12@gmail.com,Pass@789
-      -->
+
       <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet"
                   testname="CSV - User Credentials" enabled="true">
         <stringProp name="filename">users.csv</stringProp>
